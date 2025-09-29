@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1",
+    "name": "Tahsan",
+    "image": "https://yt3.googleusercontent.com/ytc/AIdro_nj_qBWXsmeyx3GHo_kvrV14wED3aBVH7HMOYE8_hWrAA=s900-c-k-c0x00ffffff-no-rj",
+    "bio": "Tahsan Rahman Khan is a former Bangladeshi musician, actor and television presenter. He was the former keyboardist and second vocalist of the Grunge and alternative rock band Black. Currently he is the lead singer of his own band called Tahsan and the Band. Tahsan was born and raised in Dhaka.",
+    "songs": [
+      {
+        "id": "101",
+        "title": "Alo Alo",
+        "duration": "4:34",
+        "audioUrl": "https://music.com.bd/download/Music/T/Tahsan/Ichche/01%20-%20Tahsan%20-%20Alo%20(music.com.bd).mp3"
+      },
+      {
+        "id": "102",
+        "title": "Irsha",
+        "duration": "5:01",
+        "audioUrl": "https://music.com.bd/download/Music/T/Tahsan/Kothopokothon/Tahsan%20-%20Irsha%20(music.com.bd).mp3"
+      }
+    ]
+  },
+  {
+    "id": "2",
+    "name": "Arnob",
+    "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRTUjfWvMJUdWe0iXkYB3KJYywQp_yjEi7WETtRp3QX6oIbpTWPjjexW3wGNPqzLX-b5OFYmRhD3uWl652D5usKiQiAKuAEWmk4egkZD1sl9g",
+    "bio": "Shayan Chowdhury Arnob is a Bangladeshi singer-songwriter, musician, painter, filmmaker, animator and producer. Arnob was the founding member of the indie folk band Bangla which later went hiatus for internal reasons. Arnob continued performing with some of the band members as Arnob and Friends.",
+    "songs": [
+      {
+        "id": "201",
+        "title": "Onek Dur",
+        "duration": "2:22",
+        "audioUrl": "https://music.com.bd/download/Music/A/Arnob/Doob/01%20-%20Arnob%20-%20Onek%20Dur%20(music.com.bd).mp3"
+      },
+      {
+        "id": "202",
+        "title": "Adhkhana",
+        "duration": "3:54",
+        "audioUrl": "https://music.com.bd/download/Music/A/Arnob/Doob/03%20-%20Arnob%20-%20Adkhana%20(music.com.bd).mp3"
+      }
+    ]
+  }
+]

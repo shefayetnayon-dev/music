@@ -1,7 +1,12 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  images: {
+    domains: [
+      "yt3.googleusercontent.com",
+      "encrypted-tbn1.gstatic.com"
+    ]
+  }
 };
 
 export default nextConfig;
