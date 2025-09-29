@@ -18,7 +18,7 @@ export default function Footer() {
               </div>
             </div>
             <p className="text-gray-400 mb-4 max-w-md">
-              This is the best music service in the world for Free Music.
+              This is the best music service in the world for Free Music. This site created by Shefayet Nayon. 
             </p>
             <div className="flex space-x-4">
               {/* Social Media Icons */}
@@ -79,15 +79,15 @@ export default function Footer() {
             <ul className="space-y-3 text-gray-400">
               <li className="flex items-start">
                 <span className="mr-2 text-purple-400">📞</span>
-                <span>+880 1712 345 678</span>
+                <span>+880 18225****</span>
               </li>
               <li className="flex items-start">
                 <span className="mr-2 text-purple-400">✉️</span>
-                <span>info@musiclogo.com</span>
+                <span>shefayetnayon@aol.com</span>
               </li>
               <li className="flex items-start">
                 <span className="mr-2 text-purple-400">📍</span>
-                <span>Dhaka, Bangladesh</span>
+                <span>Chuadanga, Bangladesh</span>
               </li>
             </ul>
           </div>
@@ -99,7 +99,7 @@ export default function Footer() {
         {/* Bottom Section */}
         <div className="flex flex-col md:flex-row justify-between items-center">
           <div className="text-gray-500 text-sm mb-4 md:mb-0">
-            &copy; {currentYear} Music Logo. All rights reserved.
+            &copy; {currentYear} Shefayet Nayon. All rights reserved.
           </div>
           <div className="flex space-x-6 text-sm">
             {['Privacy Policy', 'Terms of Use', 'Cookie Policy'].map((item) => (
